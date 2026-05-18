@@ -1,0 +1,142 @@
+/* .login {
+  display: flex;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.right {
+  width: 50%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.left {
+  width: 50%;
+  background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+  padding: 40px;
+}
+
+.left h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 18px;
+  text-align: center;
+  max-width: 400px;
+}
+
+.right h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.right input {
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+
+.right input:focus {
+  border-color: #ff4d6d;
+  outline: none;
+}
+
+.right button {
+  background: linear-gradient(90deg, #ff4d6d, #ff758c);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.right button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 77, 109, 0.3);
+}
+
+.right p {
+  margin-top: 15px;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+} */
+
+
+
+@import "./Login.css";
+
+.register-page{
+  align-items:flex-start;
+}
+
+.register-image{
+  flex:1;
+
+  display:flex;
+  align-items:center;
+
+  background:
+    linear-gradient(
+      to left,
+      rgba(15,23,42,0.82),
+      rgba(15,23,42,0.45),
+      rgba(255,255,255,0.05)
+    ),
+    url("https://images.unsplash.com/photo-1576091160550-2173dba999ef");
+
+  background-size:cover;
+  background-position:center;
+}
+
+
+/* .register-image{
+  background:
+    linear-gradient(
+      to left,
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.25),
+      rgba(255,255,255,0)
+    ),
+    url("https://images.unsplash.com/photo-1576091160550-2173dba999ef");
+
+  background-size:cover;
+  background-position:center;
+} */
+
+.register-image{
+  flex:1;
+
+  display:flex;
+  align-items:center;
+}
+
+.register-page .auth-form-side{
+  min-height:100vh;
+
+  padding-top:40px;
+  padding-bottom:40px;
+
+  overflow-y:auto;
+}
+
+.profile-upload{
+  margin-bottom:20px;
+}
+
+.profile-upload label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:bold;
+}

@@ -1,0 +1,303 @@
+.camera-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.camera-page h2 {
+  font-family: "Bradley Hand", cursive;
+  text-align: center;
+  margin-bottom: 50px;
+  color: rgb(217, 127, 0);
+}
+
+video {
+  height: 400px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border: 1px dashed gray;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.preview-c {
+  width: 533px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  border: 1px dashed gray;
+}
+
+.result-box-c {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+  border: 2px dashed #bdbdbd;
+  border-radius: 15px;
+  background: white;
+  padding: 40px;
+  width: 1000px;
+  gap: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.result-c {
+  display: flex;
+  gap: 30px;
+}
+
+.result-c img {
+  width: 200px;
+  border-radius: 10px;
+  border: 1px dashed black;
+}
+
+/* button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+} */
+
+.hero-rt {
+  margin-bottom: 50px;
+  height: 70vh;
+  width: 100%;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  /* MAGIC PART */
+  background:
+    linear-gradient(to right,
+      rgb(217, 127, 0) 25%,
+      rgb(239, 163, 56) 50%,
+      rgb(240, 183, 104) 75%,
+      rgb(255, 210, 147) 100%);
+  /* url("https://images.unsplash.com/photo-1581594693702-fbdc51b2763b"); */
+  /* url("https://www.homage.sg/wp-content/uploads/2021/04/bigstock-Orthopedic-Doctor-Wear-Medical-416507293.jpg?v=1619420307"); */
+
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+.hero-rt-content {
+  padding-left: 80px;
+  color: white;
+  z-index: 2;
+}
+
+.hero-rt-content h1 {
+  font-family: "Bradley Hand", cursive;
+  font-size: 40px;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+}
+
+.hero-rt-content p {
+  width: 80%;
+  font-size: 20px;
+  padding: 0;
+  margin-top: 15px;
+  line-height: 1.6;
+  text-align: justify;
+  text-shadow: 2px 2px 4px rgb(4, 52, 22);
+}
+
+.typing-effect {
+  display: inline-block;
+
+  overflow: hidden;
+  white-space: nowrap;
+
+  max-width: 0;
+
+  /* border-right: 3px solid white; */
+
+  animation:
+    typing 5s steps(40, end) 1.2s forwards,
+    blink 0.7s infinite;
+}
+
+/* animation: name duration timing-function delay iteration-count fill-mode; */
+
+/* Typing */
+@keyframes typing {
+  from {
+    max-width: 0;
+  }
+
+  to {
+    max-width: 100%;
+  }
+}
+
+/* Cursor blink */
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.camera-box {
+  padding: 50px;
+  width: 650px;
+  min-height: 120px;
+
+  border: 2px dashed #bdbdbd;
+  border-radius: 15px;
+
+  background: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* .upload-area-c {
+} */
+
+/* .upload-content-c {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 335px;
+  height: 251px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 40px 20px;
+} */
+
+/* 
+.upload-icon {
+  font-size: 60px;
+  color: #6b7280;
+}
+
+.upload-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+
+  margin-bottom: 20px;
+
+  color: #111827;
+}
+
+.upload-content p {
+  text-align: center;
+  font-size: 18px;
+  color: #6b7280;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.upload-content span {
+  color: #2563eb;
+  font-weight: 600;
+} */
+
+/* BUTTON */
+
+.landing-c-btn {
+  /* margin-top: 10px; */
+  padding: 14px 42px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: transparent;
+  border: 1px solid rgb(184, 108, 0);
+
+  color: black;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  z-index: 1;
+  font-weight: bold;
+
+  box-shadow: 0 2px 5px 0 black;
+}
+
+/* FILL LAYER */
+.landing-c-btn::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 0%;
+  height: 100%;
+
+  background: rgb(217, 127, 0);
+  /* background: rgba(255,255,255,0.2); */
+
+  z-index: -1;
+
+  transition: width 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.landing-c-btn:hover::before {
+  width: 100%;
+}
+
+.landing-c-btn:hover {
+  transform: scale(1.1);
+  color: white;
+  border: 1px dashed white;
+  box-shadow: 0 5px 10px 0 black;
+  /* transform: scale(1.25); */
+}
+
+.loading-box-c {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    gap: 15px;
+}
+
+.loading-box-c p {
+    color: gray;
+    font-size: 15px;
+    border: none;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* SPINNER */
+
+.loader-c {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #d1d5db;
+    border-top: 5px solid rgb(217, 127, 0);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

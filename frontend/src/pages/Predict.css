@@ -1,0 +1,211 @@
+.predict-home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.options {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+h1 {
+  font-family: "Bradley Hand", cursive;
+  text-align: left;
+  color: rgb(84, 26, 118);
+  margin: 0;
+}
+
+.card-p {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding-right: 40px;
+  padding-left: 40px;
+  width: 700px;
+  border-radius: 25px;
+  text-align: justify;
+  text-shadow: 2px 2px 4px wheat;
+  border-left: 5px solid rgb(84, 26, 118);
+}
+
+.card-p h2 {
+  font-size: 22px;
+}
+
+.card-p p {
+  margin-top: 5px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.back {
+  margin-top: 40px;
+  cursor: pointer;
+  color: #ff4d6d;
+}
+
+.hero-p {
+  margin-bottom: 100px;
+  height: 100vh;
+  width: 100%;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  /* MAGIC PART */
+  background:
+    linear-gradient(
+      to right,
+      rgb(56, 13, 81) 25%,
+      rgb(84, 26, 118) 50%,
+      rgb(113, 43, 154) 75%,
+      rgb(145, 67, 191) 100%);
+    /* url("https://images.unsplash.com/photo-1581594693702-fbdc51b2763b"); */
+    /* url("https://www.homage.sg/wp-content/uploads/2021/04/bigstock-Orthopedic-Doctor-Wear-Medical-416507293.jpg?v=1619420307"); */
+
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+.hero-p-content {
+  margin-top: 30px;
+  padding-left: 80px;
+  color: white;
+  z-index: 2;
+}
+
+.hero-p-content h1 {
+  font-family: "Bradley Hand", cursive;
+  font-size: 55px;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+}
+
+.hero-p-content p {
+  width: 80%;
+  font-size: 20px;
+  margin-top: 15px;
+  line-height: 1.6;
+  text-align: justify;
+  text-shadow: 2px 2px 4px rgb(48, 11, 70);
+}
+
+.typing-effect {
+  display: inline-block;
+
+  overflow: hidden;
+  white-space: nowrap;
+
+  max-width: 0;
+
+  /* border-right: 3px solid white; */
+
+  animation:
+    typing 5s steps(40, end) 1.2s forwards,
+    blink 0.7s infinite;
+}
+
+/* animation: name duration timing-function delay iteration-count fill-mode; */
+
+/* Typing */
+@keyframes typing {
+  from {
+    max-width: 0;
+  }
+
+  to {
+    max-width: 100%;
+  }
+}
+
+/* Cursor blink */
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.hero-p-points {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.hero-p-points li {
+  font-size: 18px;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 25px;
+  text-shadow: 2px 2px 4px rgb(48, 11, 70);
+}
+
+/* Custom bullet (modern look) */
+.hero-p-points li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* BUTTON */
+
+.landing-p-btn {
+  margin-top: 20px;
+  padding: 14px 24px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: transparent;
+  border: 1px solid rgb(84, 26, 118);
+
+  color: black;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  z-index: 1;
+  font-weight: bold;
+
+  box-shadow: 0 5px 10px 0 black;
+}
+
+/* FILL LAYER */
+.landing-p-btn::before {
+  content: "";
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 0%;
+  height: 100%;
+
+  background: rgb(84, 26, 118);
+  /* background: rgba(255,255,255,0.2); */
+
+  z-index: -1;
+
+  transition: width 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.landing-p-btn:hover::before {
+  width: 100%;
+}
+
+.landing-p-btn:hover {
+  transform: scale(1.1);
+  color: white;
+  border: 1px dashed white;
+  box-shadow: 0 5px 10px 0 black;
+  /* transform: scale(1.25); */
+}

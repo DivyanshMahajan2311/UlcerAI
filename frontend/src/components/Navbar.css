@@ -1,0 +1,233 @@
+.navbar {
+  /* position: sticky; */
+  top: 0;
+  z-index: 9999;
+  position: fixed;
+  width: 100%;
+  display: flex;
+  background:
+  /* linear-gradient(
+      to right,
+      rgba(20, 20, 20, 0.95) 35%,
+      rgba(20, 20, 20, 0.7) 60%,
+      rgba(20, 20, 20, 0.3) 100%
+    ), */
+    transparent;
+  color: white;
+  border-bottom: 1px dashed white;
+}
+
+.section {
+  scroll-margin-top: 80px;
+}
+
+.navbar h2 {
+  font-family: "Bradley Hand", cursive;
+  /* margin: 0px 50px 0px 20px; */
+  margin: auto 60px auto 20px;
+  text-shadow: 2px 2px 4px black;
+  font-size: 28px;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links li {
+  font-size: 13px;
+  margin-bottom: 0;;
+  padding: 15px;
+  cursor: pointer;
+  color: white;
+  text-shadow: 3px 3px 6px black;
+}
+
+.nav-links li:hover {
+  color: black;
+  background: white;
+  text-shadow: none;
+  text-shadow: 2px 2px 4px gray;
+}
+
+/* .nav-links span {
+  padding: 10px 20px;
+  cursor: pointer;
+  text-shadow: 2px 2px 4px black;
+  box-shadow: 2px 2px 2px black;
+}
+
+.nav-links span:hover {
+  color: black;
+  background: white;
+  text-shadow: none;
+} */
+
+/* .profile {
+  padding: 10px;
+  cursor: pointer;
+  border: 1px dashed white;
+  border-radius: 5px;
+}
+
+.dropdown {
+  position: absolute;
+  right: 56px;
+  top: 73px;
+  background: white;
+  color: black;
+  width: 180px;
+  border: 1px solid #ff4d6d;
+}
+
+.dropdown p {
+  margin: 0;
+  padding: 15px;
+  cursor: pointer;
+  border-bottom: 0.5px dashed black;
+}
+
+.dropdown p:hover {
+  background: orange;
+  color: white
+} */
+
+/* -------------------------------- */
+/* PROFILE DROPDOWN */
+/* -------------------------------- */
+
+.profile-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-btn {
+  background: transparent;
+  color: white;
+  border-left: 1px dashed white;
+  border-right: 1px dashed white;
+  padding: 20px 20px;
+  border-radius: 0px;
+  cursor: pointer;
+  font-size: 15px;
+  font-family: "Bradley Hand", cursive;
+  text-shadow: 2px 2px 4px black;
+  transition: 0.3s;
+}
+
+.profile-btn:hover {
+  background: white;
+  color: black;
+  text-shadow: 2px 2px 4px gray;
+}
+
+.profile-dropdown-content {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 250px;
+  background: rgba(20,20,20,0.95);
+  border: 1px dashed white;
+  overflow: hidden;
+  z-index: 10000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  animation: dropdownFade 0.25s ease;
+}
+
+.profile-dropdown-content p {
+  margin: 0;
+  padding: 14px 18px;
+  color: white;
+  cursor: pointer;
+  border-bottom: 1px dashed white;
+  font-family: "Bradley Hand", cursive;
+  transition: 0.3s;
+}
+
+.profile-dropdown-content p:hover {
+  background: white;
+  color: black;
+  text-shadow: none;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+
+/* .navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 30px;
+  background: linear-gradient(90deg,#6d92ff, #3b6cff, #0544ff);
+  color: white;
+  font-family: "Bradley Hand", cursive;
+}
+
+.navbar h2 {
+  margin: 0;
+  text-shadow: 2px 2px 4px #6d92ff;
+}
+
+.navbar .user {
+  border: 1px dashed white;
+  border-radius: 2px;
+}
+
+.navbar .user:hover {
+  border: 1px dashed black;
+}
+
+.nav-links {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  padding: 10px 25px;
+  color: white;
+  text-decoration: none;
+  text-shadow: 2px 2px 4px #0544ff;
+}
+
+.nav-links a:hover {
+  background-color: white;
+  color: #0544ff;
+  border-radius: 5px;
+  text-shadow: 2px 2px 4px white;
+}
+
+.nav-links button {
+  font-weight: bold;
+  background: white;
+  color: #ff4d6d;
+  border: none;
+  font-size: 15px;
+  padding: 15px 25px;
+  border-radius: 6px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.nav-links button:hover {
+  text-decoration: underline;
+} */
