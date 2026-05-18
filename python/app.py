@@ -9,9 +9,25 @@ from flask_cors import CORS
 app = Flask(__name__, static_folder="static")
 CORS(app)
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+# device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+device = torch.device("cpu")
 
-model = load_model("../python/swin_model.pth", device)
+model = None
+
+def get_model():
+
+    global model
+
+    if model is None:
+
+        model = load_model(
+            "../python/swin_model.pth",
+            device
+        )
+
+    return model
+
+# model = load_model("../python/swin_model.pth", device)
 # model = load_model("../python/swint_PIID_final.pth", device)
 
 transform = transforms.Compose([
@@ -40,15 +56,24 @@ def predict():
     original = np.array(img)
 
     input_tensor = transform(img).unsqueeze(0).to(device)
+    
+    loaded_model = get_model()
 
-    outputs = model(input_tensor)
+    # outputs = model(input_tensor)
+    outputs = loaded_model(input_tensor)
     probs = torch.softmax(outputs, dim=1)
 
     pred = torch.argmax(probs, dim=1).item()
     confidence = probs[0][pred].item()
 
     # GradCAM
-    gradcam_img = generate_gradcam(model, input_tensor, original)
+    gradcam_img = generate_gradcam(
+        loaded_model,
+        input_tensor,
+        original
+    )
+    
+    # gradcam_img = generate_gradcam(model, input_tensor, original)
     
     import time
     filename = f"gradcam_{int(time.time())}.jpg"
