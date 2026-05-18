@@ -26,3 +26,5 @@ Thumbs.db
 # AI Files
 python/swin_model.pth
 python/swint_PIID_final.pth
+
+python/*.pth
