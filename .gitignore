@@ -22,3 +22,7 @@ backend/node_modules/
 # OS files
 .DS_Store
 Thumbs.db
+
+# AI Files
+python/swin_model.pth
+python/swint_PIID_final.pth
